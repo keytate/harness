@@ -68,6 +68,7 @@ func NewServerTLSConfig() *tls.Config {
 	return &tls.Config{
 		PreferServerCipherSuites: true,
 		CurvePreferences: []tls.CurveID{
+			tls.X25519MLKEM768,
 			tls.CurveP256,
 			tls.X25519,
 		},
